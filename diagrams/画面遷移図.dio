@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="hZg7NzhDRb5zGc-V9y2H" name="ページ-1">
-        <mxGraphModel dx="588" dy="577" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="762" dy="334" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -30,17 +30,14 @@
                 <mxCell id="OiT7WSC7tJelXIeAG5mu-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ホ―ム" vertex="1">
                     <mxGeometry height="60" width="120" x="410" y="455" as="geometry"/>
                 </mxCell>
-                <mxCell id="OiT7WSC7tJelXIeAG5mu-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="アイテム設定(アイテム一覧)" vertex="1">
+                <mxCell id="OiT7WSC7tJelXIeAG5mu-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="アイテム設定" vertex="1">
                     <mxGeometry height="60" width="120" x="410" y="355" as="geometry"/>
                 </mxCell>
                 <mxCell id="OiT7WSC7tJelXIeAG5mu-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="遊んだ履歴一覧" vertex="1">
                     <mxGeometry height="60" width="120" x="564" y="455" as="geometry"/>
                 </mxCell>
-                <mxCell id="OiT7WSC7tJelXIeAG5mu-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="アイテム詳細、数値設定" vertex="1">
+                <mxCell id="OiT7WSC7tJelXIeAG5mu-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="アイテム一覧、アイテムスイッチ" vertex="1">
                     <mxGeometry height="60" width="120" x="410" y="255" as="geometry"/>
-                </mxCell>
-                <mxCell id="OiT7WSC7tJelXIeAG5mu-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="アイテムスイッチ" vertex="1">
-                    <mxGeometry height="60" width="120" x="250" y="355" as="geometry"/>
                 </mxCell>
                 <mxCell id="OiT7WSC7tJelXIeAG5mu-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ゲーム開始前設定(人数、マップ選び)" vertex="1">
                     <mxGeometry height="60" width="120" x="410" y="555" as="geometry"/>
@@ -53,9 +50,6 @@
                 </mxCell>
                 <mxCell id="OiT7WSC7tJelXIeAG5mu-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="リザルト" vertex="1">
                     <mxGeometry height="60" width="120" x="410" y="760" as="geometry"/>
-                </mxCell>
-                <mxCell id="OiT7WSC7tJelXIeAG5mu-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="履歴詳細" vertex="1">
-                    <mxGeometry height="60" width="120" x="718" y="455" as="geometry"/>
                 </mxCell>
                 <mxCell id="OiT7WSC7tJelXIeAG5mu-18" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-2" style="endArrow=classic;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="OiT7WSC7tJelXIeAG5mu-7" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -87,22 +81,10 @@
                         <mxPoint x="370" y="930" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="OiT7WSC7tJelXIeAG5mu-24" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-15" style="endArrow=classic;startArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="OiT7WSC7tJelXIeAG5mu-13" value="">
-                    <mxGeometry height="50" relative="1" width="50" as="geometry">
-                        <mxPoint x="470" y="758" as="sourcePoint"/>
-                        <mxPoint x="469.5" y="718" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
                 <mxCell id="OiT7WSC7tJelXIeAG5mu-25" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-12" style="endArrow=classic;startArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="OiT7WSC7tJelXIeAG5mu-7" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
                         <mxPoint x="469.5" y="555" as="sourcePoint"/>
                         <mxPoint x="580" y="530" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="OiT7WSC7tJelXIeAG5mu-26" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-8" style="endArrow=classic;startArrow=classic;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="OiT7WSC7tJelXIeAG5mu-11" value="">
-                    <mxGeometry height="50" relative="1" width="50" as="geometry">
-                        <mxPoint x="400" y="415" as="sourcePoint"/>
-                        <mxPoint x="400" y="375" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="OiT7WSC7tJelXIeAG5mu-27" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-8" style="endArrow=classic;startArrow=classic;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="OiT7WSC7tJelXIeAG5mu-10" value="">
@@ -111,10 +93,41 @@
                         <mxPoint x="469.5" y="315" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="OiT7WSC7tJelXIeAG5mu-29" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-9" style="endArrow=classic;startArrow=classic;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="OiT7WSC7tJelXIeAG5mu-16" value="">
+                <mxCell id="okkmIbaQh8XS8ciblY1D-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="画面遷移は、対応するボタンのクリック、または方向キーでボタンを選択してzキーを押すことで行う。ｘキーで手前の画面に戻る。ただし、ゲーム終了時は自動的にリザルト画面へ遷移する。" vertex="1">
+                    <mxGeometry height="50" width="540" x="200" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="okkmIbaQh8XS8ciblY1D-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="アイテム詳細、設定" vertex="1">
+                    <mxGeometry height="60" width="120" x="564" y="255" as="geometry"/>
+                </mxCell>
+                <mxCell id="okkmIbaQh8XS8ciblY1D-3" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-10" style="endArrow=classic;startArrow=classic;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="okkmIbaQh8XS8ciblY1D-2" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
-                        <mxPoint x="680" y="600" as="sourcePoint"/>
-                        <mxPoint x="680" y="560" as="targetPoint"/>
+                        <mxPoint x="670" y="390" as="sourcePoint"/>
+                        <mxPoint x="670" y="350" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="okkmIbaQh8XS8ciblY1D-4" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-13" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OiT7WSC7tJelXIeAG5mu-15" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="490" y="780" as="sourcePoint"/>
+                        <mxPoint x="540" y="730" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="okkmIbaQh8XS8ciblY1D-5" edge="1" parent="1" style="endArrow=classic;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="OiT7WSC7tJelXIeAG5mu-12" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="760" y="790"/>
+                            <mxPoint x="760" y="585"/>
+                        </Array>
+                        <mxPoint x="530" y="790" as="sourcePoint"/>
+                        <mxPoint x="720" y="790" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="okkmIbaQh8XS8ciblY1D-7" edge="1" parent="1" source="OiT7WSC7tJelXIeAG5mu-15" style="endArrow=classic;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="OiT7WSC7tJelXIeAG5mu-7" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="380" y="670"/>
+                        </Array>
+                        <mxPoint x="260" y="720" as="sourcePoint"/>
+                        <mxPoint x="390" y="520" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
             </root>
