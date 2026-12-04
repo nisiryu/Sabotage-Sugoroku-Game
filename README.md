@@ -19,10 +19,6 @@
 ## 使用技術（予定）
 
 Next.js
-TypeScript
 CSS
 Supabase
 
-## 開発状況
-
-企画・設計段階
